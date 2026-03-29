@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberNest</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <header class="Navbar">
+        <a href="Index.html" class="logo">Cyber<span>Nest</span></a>
+        <nav>
+            <a href="Index.html">Home</a>
+            <a href="Products.html" class="active">Products</a>
+            <a href="About.html">About</a>
+        </nav>
+        <div class="Navbar-Icon">
+            <a href="Cart.html" class="NavBtn" aria-label="Cart"> Cart🛒
+                <span class="Cartspan" id="cart-count-badge" style="display:none;">0</span>
+            </a>
+            <a href="Login.html" class="Signinlink">Log In</a>
+            <button class="SigninBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="Pagebanner">
+        <div class="Wrapper">
+            <div class="BannerContent">
+                <div class="BannerLink">
+                    <a href="Index.html">Home</a>
+                    <span class="Sep">›</span>
+                    <span>Products</span>
+                </div>
+                <h1>All <span id="Grad">Laptops</span></h1>
+            </div>
+        </div>
+    </div>
+
+    <section class="product">
+        <div class="Wrapper">
+
+            <div class="product-controls">
+                <div class="search-wrap">
+                    <span class="search-icon">🔍</span>
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Search laptops..."
+                        aria-label="Search products"
+                    />
+                </div>
+                <select id="sort-select" aria-label="Sort products">
+                    <option value="default">Sort: Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A → Z</option>
+                </select>
+            </div>
+
+            <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter by brand">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Apple">Apple</button>
+                <button class="filter-btn" data-filter="Lenovo">Lenovo</button>
+                <button class="filter-btn" data-filter="Asus">Asus</button>
+                <button class="filter-btn" data-filter="Msi">MSI</button>
+                <button class="filter-btn" data-filter="Acer">Acer</button>
+            </div>
+
+            <p class="ProductC">
+                Showing <span id="ProductCount">0</span> products
+            </p>
+
+            <div class="productgrid" id="productgrid">
+            </div>
+
+            <div id="no-results" class="no-results hidden">
+                <div class="no-results-icon">🔍</div>
+                <p>No laptops found matching your criteria.</p>
+                <button onclick="resetFilters()" class="filter-btn" style="margin-top:1rem;">Clear Filters</button>
+            </div>
+
+        </div>
+    </section>
+
+   
+    <footer>
+        <div class="Wrapper">
+            <div class="TopFooter">
+                <div>
+                    <div class="footerName"><center>CyberNest</center></div>
+                    <center><p>Your one and only stop for premium laptops from the world's best top brands.</p></center>
+                </div>
+            </div>
+        </div>
+        <div class="bottomFooter">
+            <center><span>&copy; 2026 CyberNest. All rights reserved</span></center>
+        </div>
+    </footer>
+
+    <script src="Products.js"></script>
+
+</body>
+</html>

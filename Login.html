@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberNest</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <header class="Navbar">
+        <a href="Index.html" class="logo">Cyber<span>Nest</span></a>
+            <nav >
+                <a href="Index.html" class="active">Home</a>
+                <a href="Products.html">Products</a>
+                <a href="About.html">About</a>
+            </nav>
+        <div class="Navbar-Icon">
+            <a href="Cart.html" class="NavBtn" aria-label="Cart"> Cart🛒 
+                <span class="Cartspan" style="display: none;">0</span>
+            </a>
+            <a href="Login.html" class="Signinlink">Log In</a>
+            <button class="SigninBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    
+    <main class="login">
+
+        <div class="logincard">
+
+            <div class="log">CyberNest</div>
+            <h1 class="logtitle">Welcome</h1>
+            <p class="logP">Sign in to access you account</p>
+    <form id="Logform">
+            <div class="loginform">
+                <label for="LoginUsername/Email">Username or Email</label>
+                <input type="text" name="username" placeholder="Enter your Username or Email" autocomplete="username"/>
+                <span class="error-msg" role="alert"></span>
+            </div>
+
+            <div class="loginform">
+                <label for="LoginPassword">Password</label>
+                <input type="password" name="password"  placeholder="Enter your password"   autocomplete="current-password" />
+                <span class="error-msg" role="alert"></span>
+            </div>
+            
+            <div class="loginbtndiv">
+                <button type="submit" class="loginbtn">
+                Sign In
+            </button>
+            </div>
+    </form>
+
+        <div class="divider">_________________or__________________</div>
+
+        
+        <div class="headsbg" id="hbg">
+            <div class="headsupcontent">
+                <p> <strong>Demo:</strong> Register an account first, then log in with those credentials.</p>
+            </div>
+        </div>
+
+        <div class="regis">
+            Don't have an account?
+            <a href="Register.html" class="regisgradient-text">Create One</a>
+        </div>
+
+        </div>
+    </main>
+
+
+
+    <footer>    
+    <div class="Wrapper">
+        <div class="TopFooter">
+            <div>
+                <div class="footerName"><center>CyberNest</center></div>
+                <center><p>Your one and only stop for premium laptops from the world's best top brands.</p></center>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottomFooter">
+        <center><span> &copy; 2026 CyberNest. All rights reserved</span></center>
+    </div>
+</footer>
+</body>
+</html>
